@@ -1,11 +1,11 @@
 cask "aibertyper" do
-  version "0.6.0"
-  sha256 "bfe522a6a0ee4f71064aaee2a77e0215edb3009ffa2297e08685f1a736e93fbd"
+  version "0.7.0"
+  sha256 "14869597f5d41510818b39b1ae8993eb71ddc870a7532898b958b8e74de78039"
 
-  url "https://github.com/AitorBermeRuiz/AitorTyper/releases/download/v#{version}/AiberTyper-#{version}.zip"
+  url "https://github.com/AitorBermeRuiz/AiberTyper/releases/download/v#{version}/AiberTyper-#{version}.zip"
   name "AiberTyper"
   desc "Typing practice from the menu bar"
-  homepage "https://github.com/AitorBermeRuiz/AitorTyper"
+  homepage "https://github.com/AitorBermeRuiz/AiberTyper"
 
   depends_on macos: :sonoma
 
