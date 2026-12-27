@@ -1,6 +1,6 @@
 cask "aibertyper" do
-  version "0.7.2"
-  sha256 "f676ccaf54fdf314b5bd1e2910e9fbfe4067e74d22a4badb8058ed8c554cfa09"
+  version "0.8.0"
+  sha256 "126abc7d9c7b4415fe34bee0f61580c7bdeee461503d011d3940f7f5e4cbd256"
 
   url "https://github.com/AitorBermeRuiz/AiberTyper/releases/download/v#{version}/AiberTyper-#{version}.zip"
   name "AiberTyper"
